@@ -6,16 +6,6 @@ import { motion } from "framer-motion";
 export default function Hero() {
   return (
     <section className="relative flex flex-1 flex-col items-center justify-center px-6">
-      {/* Ambient white glow backdrop */}
-      <div
-        className="pointer-events-none absolute left-1/2 top-1/2 z-0 h-[500px] w-[700px] max-w-[120vw] -translate-x-1/2 -translate-y-1/2"
-        style={{
-          background:
-            "radial-gradient(circle at 50% 50%, rgba(49,112,229,0.30) 0%, rgba(49,112,229,0.10) 35%, transparent 65%)",
-          filter: "blur(60px)",
-        }}
-      />
-
       {/* Starpath wordmark */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
