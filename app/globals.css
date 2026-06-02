@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-manrope);
+  --font-michroma: var(--font-michroma);
+}
+
+html {
+  height: 100%;
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+  touch-action: pan-x pan-y;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  touch-action: pan-x pan-y;
+}
+
+/* Prevent double-tap and pinch zoom on all elements */
+* {
+  touch-action: pan-x pan-y;
+}
