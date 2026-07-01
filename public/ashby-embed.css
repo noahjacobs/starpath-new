@@ -1,0 +1,314 @@
+/*
+ * Starpath theme for the embedded Ashby job board.
+ * Loaded inside the Ashby iframe via customCssUrl — this exact URL
+ * (https://starpath.space/ashby-embed.css) must be listed in
+ * Ashby Admin → Job Boards → Embedding → Allowed Custom CSS URLs.
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Michroma&display=swap");
+
+/* ---------- Base ---------- */
+
+html,
+body {
+  background: transparent !important;
+}
+
+body,
+body * {
+  font-family: "Manrope", -apple-system, "Segoe UI", Helvetica, Arial,
+    sans-serif !important;
+}
+
+body {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+strong,
+b {
+  color: #ffffff !important;
+}
+
+p,
+li {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+hr {
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+a {
+  color: #4a8af0;
+}
+
+/* Kill the default white panel backgrounds so the page's dark
+   backdrop shows through. */
+[class*="_container_"],
+[class*="_section_"],
+[class*="_content_"] {
+  background-color: transparent !important;
+}
+
+/* ---------- Job board list ---------- */
+
+.ashby-job-board-heading {
+  font-family: "Michroma", "Manrope", sans-serif !important;
+  font-size: 22px !important;
+  letter-spacing: 0.04em;
+  color: #ffffff !important;
+}
+
+.ashby-job-board-heading-count {
+  color: #4a8af0 !important;
+}
+
+.ashby-department-heading {
+  color: rgba(255, 255, 255, 0.45) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+.ashby-job-posting-brief-title {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  transition: color 0.2s ease;
+}
+
+.ashby-job-posting-brief:hover .ashby-job-posting-brief-title {
+  color: #4a8af0 !important;
+}
+
+.ashby-job-posting-brief-details {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.ashby-job-posting-brief-details * {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* ---------- Filters ---------- */
+
+.ashby-job-board-filters-label {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+select.ashby-job-board-filter {
+  /* Ashby paints the pill with a white linear-gradient background-image */
+  background-image: none !important;
+  background-color: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 9999px !important;
+  color: #ffffff !important;
+}
+
+select.ashby-job-board-filter:focus {
+  border-color: rgba(74, 138, 240, 0.6) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(74, 138, 240, 0.15) !important;
+}
+
+/* Native dropdown lists */
+select.ashby-job-board-filter option {
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+[class*="_filterIconContainer_"] svg,
+[class*="_filterIconContainer_"] svg path {
+  color: rgba(255, 255, 255, 0.6) !important;
+  fill: rgba(255, 255, 255, 0.6) !important;
+}
+
+.ashby-job-board-reset-filters-label {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.ashby-job-board-reset-filters-label:hover {
+  color: #ffffff !important;
+}
+
+.ashby-job-board-reset-filters-label svg,
+.ashby-job-board-reset-filters-label svg path {
+  fill: currentColor !important;
+}
+
+/* ---------- Job posting page ---------- */
+
+.ashby-job-posting-heading {
+  font-family: "Michroma", "Manrope", sans-serif !important;
+  letter-spacing: 0.03em;
+  color: #ffffff !important;
+}
+
+.ashby-job-board-back-to-all-jobs-button {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.ashby-job-board-back-to-all-jobs-button:hover {
+  color: #ffffff !important;
+}
+
+.ashby-job-board-back-to-all-jobs-button svg,
+.ashby-job-board-back-to-all-jobs-button svg path {
+  fill: currentColor !important;
+}
+
+.ashby-job-posting-left-pane,
+.ashby-job-posting-left-pane * {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.ashby-job-posting-left-pane h2,
+.ashby-job-posting-left-pane h3,
+.ashby-job-posting-left-pane h4 {
+  color: rgba(255, 255, 255, 0.45) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+}
+
+/* Tabs (Overview / Application) */
+[class*="_tab_"] {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+[class*="_tab_"][class*="_active_"] {
+  color: #ffffff !important;
+}
+
+.ashby-job-posting-right-pane-tab-slider {
+  background-color: #4a8af0 !important;
+}
+
+/* ---------- Buttons ---------- */
+
+button[class*="_primary_"],
+a[class*="_primary_"],
+.ashby-application-form-submit-button {
+  background-color: #4a8af0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 9999px !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  transition: background-color 0.2s ease;
+}
+
+button[class*="_primary_"]:hover,
+a[class*="_primary_"]:hover,
+.ashby-application-form-submit-button:hover {
+  background-color: #6ba0f5 !important;
+}
+
+button[class*="_secondary_"],
+button[class*="_quaternary_"] {
+  color: rgba(255, 255, 255, 0.8) !important;
+  background-color: transparent !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+button[class*="_secondary_"]:hover,
+button[class*="_quaternary_"]:hover {
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* Icon fills inside buttons follow the button text color instead of
+   Ashby's purple */
+button svg path {
+  fill: currentColor !important;
+}
+
+/* Sparkle icon on the autofill panel */
+.ashby-application-form-autofill-input-root > div:first-child svg path {
+  fill: #4a8af0 !important;
+}
+
+/* ---------- Application form ---------- */
+
+.ashby-application-form-container input:not([type="checkbox"]):not([type="radio"]),
+.ashby-application-form-container textarea,
+.ashby-application-form-container select {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 12px !important;
+  color: #ffffff !important;
+}
+
+.ashby-application-form-container input:focus,
+.ashby-application-form-container textarea:focus,
+.ashby-application-form-container select:focus {
+  border-color: rgba(74, 138, 240, 0.6) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(74, 138, 240, 0.15) !important;
+}
+
+.ashby-application-form-container input::placeholder,
+.ashby-application-form-container textarea::placeholder {
+  color: rgba(255, 255, 255, 0.35) !important;
+}
+
+.ashby-application-form-container select option {
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+.ashby-application-form-question-title {
+  color: #ffffff !important;
+}
+
+.ashby-application-form-field-entry label,
+.ashby-application-form-field-entry legend {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* Segmented Yes/No options */
+button[class*="_option_"] {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  color: rgba(255, 255, 255, 0.55) !important;
+  background-color: transparent !important;
+}
+
+button[class*="_option_"][class*="_active_"] {
+  border-color: #4a8af0 !important;
+  background-color: rgba(74, 138, 240, 0.15) !important;
+  color: #ffffff !important;
+}
+
+/* Resume autofill panel ("Autofill from resume") */
+.ashby-application-form-autofill-input-root {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+/* Resume autofill / upload drop-zone */
+.ashby-application-form-autofill-input-base-layer {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  border: 1px dashed rgba(255, 255, 255, 0.25) !important;
+  border-radius: 16px !important;
+}
+
+.ashby-application-form-autofill-input-title {
+  color: #ffffff !important;
+}
+
+.ashby-application-form-autofill-input-description {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* ---------- Footer ---------- */
+
+[class*="_powered_"],
+[class*="_powered_"] a {
+  color: rgba(255, 255, 255, 0.35) !important;
+}

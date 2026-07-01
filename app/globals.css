@@ -33,3 +33,9 @@ body {
 * {
   touch-action: pan-x pan-y;
 }
+
+/* Keep the Ashby embed clear of the fixed navbar when its script
+   auto-scrolls the container into view. */
+#ashby_embed {
+  scroll-margin-top: 96px;
+}

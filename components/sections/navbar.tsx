@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
 
 const glassButton = {
@@ -23,25 +24,25 @@ export default function Navbar() {
         WebkitBackdropFilter: "blur(20px)",
       }}
     >
-      <Image
-        src="/brand/starpath-symbol.png"
-        alt="Starpath"
-        width={28}
-        height={28}
-        priority
-        className="h-7 w-auto"
-      />
+      <Link href="/" aria-label="Starpath home">
+        <Image
+          src="/brand/starpath-symbol.png"
+          alt="Starpath"
+          width={28}
+          height={28}
+          priority
+          className="h-7 w-auto"
+        />
+      </Link>
 
       <div className="flex items-center gap-3">
-        <a
-          href="https://jobs.ashbyhq.com/starpath.space"
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          href="/careers"
           className="flex h-10 items-center rounded-full px-6 text-sm font-semibold tracking-wide text-white transition-colors hover:bg-white/10"
           style={glassButton}
         >
           Careers
-        </a>
+        </Link>
         <a
           href="https://starlight.space"
           target="_blank"
