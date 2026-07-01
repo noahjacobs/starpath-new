@@ -28,16 +28,7 @@ export default function CareersPage() {
 
       <Navbar />
 
-      <section className="relative z-10 mx-auto w-full max-w-4xl px-6 pt-32 pb-10 md:pt-40">
-        <h1 className="font-michroma text-3xl tracking-wide text-white md:text-4xl">
-          Careers
-        </h1>
-        <p className="mt-4 max-w-2xl text-base font-light text-white/60 md:text-lg">
-          Help build the infrastructure to power humanity in space.
-        </p>
-      </section>
-
-      <section className="relative z-10 mx-auto w-full max-w-4xl flex-1 px-6 pb-24">
+      <section className="relative z-10 mx-auto w-full max-w-7xl flex-1 px-2 pt-20 pb-16 md:px-4 md:pt-20">
         <AshbyJobBoard />
       </section>
 
